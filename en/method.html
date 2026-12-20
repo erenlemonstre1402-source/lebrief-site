@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method &amp; transparency — LE BRIEF</title>
+<meta name="description" content="Football and basketball analysis, real numbers from the ESPN API, clear predictions, a confidence index and a risk level. No account, no paywall.">
+<meta property="og:site_name" content="LE BRIEF">
+<meta property="og:title" content="Method &amp; transparency — LE BRIEF">
+<meta property="og:description" content="Football and basketball analysis, real numbers from the ESPN API, clear predictions, a confidence index and a risk level. No account, no paywall.">
+<meta property="og:image" content="../../assets/logos/favicon.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@lebrief14">
+<link rel="icon" type="image/png" href="../../assets/logos/favicon.svg">
+<link rel="apple-touch-icon" href="../../assets/logos/favicon.svg">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="../en/index.html">LE <span>BRIEF</span></a>
+    <nav class="nav-links"><a href="../en/index.html" class="">Home</a><a href="../en/football.html" class="">Football</a><a href="../en/basketball.html" class="">Basketball</a><a href="../en/method.html" class="active">Method</a></nav>
+    <div class="lang"><a href="../fr/method.html" class="">FR</a><a href="../en/method.html" class="active">EN</a><a href="../de/method.html" class="">DE</a></div>
+    <a class="tiktok-pill" href="https://www.tiktok.com/@lebrief14" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.77.12V9.77a5.76 5.76 0 0 0-.77-.05A5.69 5.69 0 1 0 15.54 15.4V8.9a7.35 7.35 0 0 0 4.3 1.38V7.19a4.29 4.29 0 0 1-3.24-1.37Z"/></svg><span>@lebrief14</span></a>
+  </div>
+</header>
+<main>
+
+<div class="wrap hero" style="padding-bottom:8px">
+  <span class="kicker">100% free · FR / EN / DE</span>
+  <h1>Method &amp; transparency</h1>
+  <p class="lead">How LE BRIEF calculates its predictions without inventing numbers.</p>
+</div>
+<div class="wrap method">
+  <section class="panel"><h3>1. The data</h3><p>All statistics come from the public ESPN API (no key): scores and team schedules, standings, recent form. Odds are displayed only when ESPN exposes real odds (DraftKings); otherwise no price appears. If a competition returns no fixtures (e.g. Euroleague or the Ligue 1 winter break), the site says so and invents nothing.</p></section>
+  <section class="panel"><h3>2. Football model (Poisson / xG)</h3><p>Expected goals for each team are estimated from real home and away averages (goals scored and conceded), adjusted by the points gap in the table. An independent Poisson distribution on those two averages gives the 1 / X / 2 probabilities and the predicted score (rounded expected goals).</p></section>
+  <section class="panel"><h3>3. Basketball model (expected points)</h3><p>Expected points for each team combine real season averages and home/away splits, plus a ±1.3 point home-court edge. The win probability comes from a normal distribution centred on the expected margin, with a margin standard deviation computed from the last 10 games (bounded between 9.5 and 15). There are no draws in basketball.</p></section>
+  <section class="panel"><h3>4. Confidence index (0-100)</h3><p>The index combines the expected gap between teams, agreement with the standings, recent result stability, sample size and home advantage. It never depends on odds. A high index is not a certainty.</p></section>
+  <section class="panel"><h3>5. Risk level (LOW / MEDIUM / HIGH)</h3><p>Risk aggregates model uncertainty (small expected gap), volatility of recent results, sample size and closeness of probabilities. LOW = clear gap and stable data; MEDIUM = several uncertainty factors; HIGH = very open game or volatile data.</p></section>
+  <section class="panel"><h3>6. Limits</h3><p>No model guarantees a win. Injuries, line-ups, schedules and refereeing are not modelled in v1. ESPN data may be incomplete or delayed. Analysis is informational and is not betting advice. Responsible gambling, 18+.</p></section>
+  <section class="panel"><h3>Follow LE BRIEF on TikTok</h3><p>Find LE BRIEF every day on TikTok: @lebrief14 (https://www.tiktok.com/@lebrief14).</p><a class="tiktok-pill" href="https://www.tiktok.com/@lebrief14" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.77.12V9.77a5.76 5.76 0 0 0-.77-.05A5.69 5.69 0 1 0 15.54 15.4V8.9a7.35 7.35 0 0 0 4.3 1.38V7.19a4.29 4.29 0 0 1-3.24-1.37Z"/></svg><span>Follow us on TikTok · @lebrief14</span></a></section>
+  <div class="disclaimer-bar">Responsible gambling — 18+. No win is guaranteed. Analysis for information only.</div>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>Responsible gambling — 18+. No win is guaranteed. Analysis for information only.</p>
+    <p style="margin-top:6px">© 2026 LE BRIEF — v1. Public ESPN data. Free site, no paywall. 18+.</p>
+    <div class="social-footer"><a class="soc" href="https://www.tiktok.com/@lebrief14" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.77.12V9.77a5.76 5.76 0 0 0-.77-.05A5.69 5.69 0 1 0 15.54 15.4V8.9a7.35 7.35 0 0 0 4.3 1.38V7.19a4.29 4.29 0 0 1-3.24-1.37Z"/></svg><span>TikTok · @lebrief14</span></a><span class="soc off" aria-disabled="true">Instagram · coming soon</span><span class="soc off" aria-disabled="true">YouTube · coming soon</span></div>
+<p class="legal-links" style="margin-top:8px;font-size:.85em"><a href="../privacy.html">Privacy Policy</a> · <a href="../terms.html">Terms of Service</a></p>
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
