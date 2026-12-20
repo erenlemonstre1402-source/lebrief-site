@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Méthode &amp; transparence — LE BRIEF</title>
+<meta name="description" content="Analyses football et basketball, chiffres réels tirés de l&#x27;API ESPN, pronostics clairs, indice de confiance et niveau de risque. Sans compte, sans paywall.">
+<meta property="og:site_name" content="LE BRIEF">
+<meta property="og:title" content="Méthode &amp; transparence — LE BRIEF">
+<meta property="og:description" content="Analyses football et basketball, chiffres réels tirés de l&#x27;API ESPN, pronostics clairs, indice de confiance et niveau de risque. Sans compte, sans paywall.">
+<meta property="og:image" content="../../assets/logos/favicon.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@lebrief14">
+<link rel="icon" type="image/png" href="../../assets/logos/favicon.svg">
+<link rel="apple-touch-icon" href="../../assets/logos/favicon.svg">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="../fr/index.html">LE <span>BRIEF</span></a>
+    <nav class="nav-links"><a href="../fr/index.html" class="">Accueil</a><a href="../fr/football.html" class="">Football</a><a href="../fr/basketball.html" class="">Basketball</a><a href="../fr/method.html" class="active">Méthode</a></nav>
+    <div class="lang"><a href="../fr/method.html" class="active">FR</a><a href="../en/method.html" class="">EN</a><a href="../de/method.html" class="">DE</a></div>
+    <a class="tiktok-pill" href="https://www.tiktok.com/@lebrief14" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.77.12V9.77a5.76 5.76 0 0 0-.77-.05A5.69 5.69 0 1 0 15.54 15.4V8.9a7.35 7.35 0 0 0 4.3 1.38V7.19a4.29 4.29 0 0 1-3.24-1.37Z"/></svg><span>@lebrief14</span></a>
+  </div>
+</header>
+<main>
+
+<div class="wrap hero" style="padding-bottom:8px">
+  <span class="kicker">100 % gratuit · FR / EN / DE</span>
+  <h1>Méthode &amp; transparence</h1>
+  <p class="lead">Comment LE BRIEF calcule ses pronostics, sans inventer de chiffres.</p>
+</div>
+<div class="wrap method">
+  <section class="panel"><h3>1. Les données</h3><p>Toutes les statistiques viennent de l&#x27;API publique ESPN (aucune clé) : scores et calendriers d&#x27;équipe, classements, forme récente. Les cotes ne sont affichées que lorsqu&#x27;ESPN expose une cote réelle (DraftKings) ; sinon aucun prix n&#x27;apparaît. Si une compétition ne renvoie aucun match (ex. Euroligue ou trêve de Ligue 1), le site l&#x27;indique et n&#x27;invente rien.</p></section>
+  <section class="panel"><h3>2. Modèle football (Poisson / xG)</h3><p>On estime les buts attendus de chaque équipe à partir des moyennes réelles à domicile et à l&#x27;extérieur (buts marqués et encaissés), ajustées par l&#x27;écart de points au classement. Une loi de Poisson indépendante sur ces deux moyennes donne les probabilités 1 / X / 2 et le score prédit (arrondi des buts attendus).</p></section>
+  <section class="panel"><h3>3. Modèle basketball (points attendus)</h3><p>On estime les points attendus de chaque équipe avec les moyennes réelles de la saison et les splits domicile/extérieur, plus un avantage du terrain de ±1,3 point. La probabilité de victoire vient d&#x27;une loi normale centrée sur l&#x27;écart attendu, avec un écart-type de marge calculé sur les 10 derniers matchs (borné entre 9,5 et 15). Pas de match nul au basket.</p></section>
+  <section class="panel"><h3>4. Indice de confiance (0-100)</h3><p>L&#x27;indice combine l&#x27;écart attendu entre les deux équipes, la cohérence avec le classement, la stabilité récente des résultats, la taille de l&#x27;échantillon et l&#x27;avantage du terrain. Il ne dépend jamais des cotes. Un indice élevé n&#x27;est pas une certitude.</p></section>
+  <section class="panel"><h3>5. Niveau de risque (FAIBLE / MOYEN / ÉLEVÉ)</h3><p>Le risque agrège l&#x27;incertitude du modèle (écart attendu faible), la volatilité des derniers résultats, la taille de l&#x27;échantillon et la proximité des probabilités. FAIBLE = écart net et données stables ; MOYEN = plusieurs facteurs d&#x27;incertitude ; ÉLEVÉ = issue très ouverte ou données volatiles.</p></section>
+  <section class="panel"><h3>6. Limites</h3><p>Aucun modèle ne garantit un gain. Les blessures, compositions, calendriers et arbitrages ne sont pas modélisés en v1. Les données ESPN peuvent être incomplètes ou en retard. Les analyses sont informatives et ne constituent pas un conseil de pari. Jeu responsable, 18+.</p></section>
+  <section class="panel"><h3>Suivez LE BRIEF sur TikTok</h3><p>Retrouvez LE BRIEF au quotidien sur TikTok : @lebrief14 (https://www.tiktok.com/@lebrief14).</p><a class="tiktok-pill" href="https://www.tiktok.com/@lebrief14" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.77.12V9.77a5.76 5.76 0 0 0-.77-.05A5.69 5.69 0 1 0 15.54 15.4V8.9a7.35 7.35 0 0 0 4.3 1.38V7.19a4.29 4.29 0 0 1-3.24-1.37Z"/></svg><span>Suivez-nous sur TikTok · @lebrief14</span></a></section>
+  <div class="disclaimer-bar">Jeu responsable — 18+. Aucun gain n&#x27;est garanti. Analyses à titre informatif uniquement.</div>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>Jeu responsable — 18+. Aucun gain n&#x27;est garanti. Analyses à titre informatif uniquement.</p>
+    <p style="margin-top:6px">© 2026 LE BRIEF — v1. Données publiques ESPN. Site gratuit, sans paywall. 18+.</p>
+    <div class="social-footer"><a class="soc" href="https://www.tiktok.com/@lebrief14" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 1 1-2.59-2.59c.27 0 .53.04.77.12V9.77a5.76 5.76 0 0 0-.77-.05A5.69 5.69 0 1 0 15.54 15.4V8.9a7.35 7.35 0 0 0 4.3 1.38V7.19a4.29 4.29 0 0 1-3.24-1.37Z"/></svg><span>TikTok · @lebrief14</span></a><span class="soc off" aria-disabled="true">Instagram · bientôt</span><span class="soc off" aria-disabled="true">YouTube · bientôt</span></div>
+<p class="legal-links" style="margin-top:8px;font-size:.85em"><a href="../privacy.html">Privacy Policy</a> · <a href="../terms.html">Terms of Service</a></p>
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
