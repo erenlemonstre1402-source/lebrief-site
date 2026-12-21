@@ -1,4 +1,3 @@
 Contact: https://www.tiktok.com/@lebrief14
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: fr, en, de
-Canonical: https://erenlemonstre1402-source.github.io/wc2026-publisher/.well-known/security.txt
